@@ -66,13 +66,8 @@ int main()
     printf("Enter side b: ");
     double b = getDouble();
     checkSide(b);
-    printf("Enter 1 - perimeter, 2 - area, 3 - diagonal: ");
+    printf("Enter %d - perimeter, %d - area, %d - diagonal: ",PERIMETER, AREA, DIAGONAL);
     int choice = getInt();
-    if (choice < PERIMETER || choice > DIAGONAL)
-    {
-        printf("Error");
-        exit(1);
-    }
     enum Action action = (enum Action)choice;
     switch (action)
     {
@@ -85,6 +80,9 @@ int main()
         case DIAGONAL:
             printf("Diagonal is %lf\n",diagonal(a,b));
             break;
+        default:
+            printf("Error");
+            exit(1);
     }
     return 0;
 }
