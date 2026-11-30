@@ -33,7 +33,7 @@ int main()
     const double a = 0.1; // начало интервала табуляции
     const double b = 0.8; // конец интервала табуляции
     const double h = 0.1; // шаг табуляции
-    const double eps = 0.00001; // точность вычисления суммы ряда
+    const double eps = 1/pow(30,5); // точность вычисления суммы ряда (30^-5)
     for (double x = a; x < b + h/2; x += h) // h/2, чтобы конечная точка не потерялась из-за погрешности
     {
         printf("x = %lf, y = %lf, s = %lf\n",x, getY(x), getSum(x,eps));
@@ -61,4 +61,4 @@ double getSum(const double x, const double eps)
 double getCoef(const double x, const int n)
 {
     return pow(x,4)*(4*n+1)/(4*n+5); // отношение (n+1)-го члена ряда к n-му
-}
+} 
