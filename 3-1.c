@@ -6,7 +6,7 @@
 
 /**
  * @brief Считывает с клавиатуры значение с плавающей точкой
- * @param message сообщение-приглашение для ввода
+ * @param message - сообщение-приглашение для ввода
  * @return Считанное значение
  */
 double getValue(const char* message);
@@ -19,21 +19,21 @@ void checkStep(const double step);
 
 /**
  * @brief Проверяет, что начало отрезка не больше его конца
- * @param xbegin начало отрезка табуляции
+ * @param xbegin - начало отрезка табуляции
  * @param xend конец отрезка табуляции
  */
 void checkSegment(const double xbegin,const double xend);
 
 /**
  * @brief Проверяет, что функция определена в точке x
- * @param x значение переменной x
+ * @param x - значение переменной x
  * @return true, если функцию можно вычислить, иначе false
  */
 bool isOOF(const double x);
 
 /**
  * @brief Вычисляет значение функции по заданной формуле
- * @param x значение переменной x
+ * @param x - значение переменной x
  * @return Рассчитанное значение
  */
 double getY(const double x);
