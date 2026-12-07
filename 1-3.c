@@ -1,4 +1,11 @@
 #include <stdio.h>
+#include <stdlib.h>
+
+/**
+ *@brief Считывает с клавиатуры занчение с плавающей точкой
+ *@return Считанное значение
+ */
+double getDouble();
 
 /**
  * @brief вычисляет работу электрического тока за 20 минут
@@ -14,13 +21,10 @@ double work(const double current, const double voltage);
  */
 int main()
 {
-    const double current = 0;
-    const double voltage = 0;
-
-    printf("Hello! Write current: ");
-    scanf("%ld", &current);
-    printf("Hello! Write voltage: ");
-    scanf("%ld", &voltage);
+    printf("write current: ");
+    double current = getDouble();
+    printf("write voltage: ");
+    double voltage = getDouble();
 
     printf("A = %lf J", work(current, voltage));
 
@@ -32,4 +36,13 @@ double work(const double current, const double voltage)
     const double seconds = 20 * 60;
 
     return current * voltage * seconds;
+}
+
+double getDouble(){
+    double x = 0.0;
+    if (scanf("%lf", &x) != 1){
+        printf("Error");
+        exit(1);
+    }
+    return x;
 }
