@@ -4,24 +4,32 @@
 
 /**
  *@brief считает диагональ прямоугольника
+ *@side1 значение переменной side1
+ *@side2 значение переменной side2
  *@return считает значение
  */
 double Diagonal(const double side1, const double side2);
 
 /**
  *@brief считает периметр прямоугольника
+ *@side1 значение переменной side1
+ *@side2 значение переменной side2
  *@return считает значение
  */
 double Perimeter(const double side1, const double side2);
 
 /**
  *@brief считает площадь прямоугольника
+ *@side1 значение переменной side1
+ *@side2 значение переменной side2
  *@return считает значение
  */
 double Square(const double side1, const double side2);
 
 /**
  *@brief проверяет, что сторона положительное число
+ *@side1 значение переменной side1
+ *@side2 значение переменной side2
  *@param side считанное значение стороны квадрата
  */
 void checkSide(const double side1, const double side2);
